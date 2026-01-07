@@ -1,7 +1,23 @@
 {
   "expo": {
     "name": "helpdesk-app",
-    "slug": "helpdesk-app",
-    "version": "1.0.0"
+    "slug": "helpdesk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "helpdesk-app",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d8afa7be-4421-49b5-a7ae-298c3af1fae8"
+      }
+    },
+    "android": {
+      "package": "com.guiborim.helpdesk"
+    }
   }
 }

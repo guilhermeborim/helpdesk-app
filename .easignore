@@ -1,0 +1,52 @@
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# Expo
+.expo
+.expo-shared
+web-build
+
+# Android
+android/.gradle
+android/build
+android/app/build
+android/app/.cxx
+android/.idea
+android/local.properties
+android/gradlew
+android/gradlew.bat
+android/gradle
+android/keystores
+
+# iOS
+ios/build
+ios/Pods
+ios/.xcworkspace
+ios/.xcodeproj
+ios/.idea
+
+# Tests & Coverage
+coverage
+__tests__
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+
+# Cache
+.cache
+.tmp
+
+# Env files (segurança)
+.env
+.env.*
